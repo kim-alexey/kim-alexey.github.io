@@ -280,6 +280,7 @@ function ProjectDialog({
                 {project.files.map((file) => (
                   <a
                     key={file.path}
+                    download={file.path.endsWith(".accdb")}
                     href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}${file.path}`}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -749,7 +750,7 @@ export default function Portfolio() {
               </p>
             </div>
             <div className="project-filters" aria-label="Filter projects">
-              {["All work", "Planning"].map((f) => (
+              {["All work", "Planning", "Data"].map((f) => (
                 <button
                   key={f}
                   className={filter === f ? "active" : ""}

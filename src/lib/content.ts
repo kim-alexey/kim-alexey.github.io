@@ -153,6 +153,46 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    id: "02",
+    title: "Football Insights Database",
+    category: "Data",
+    context: "ISE 305 · Team project · Fall 2026",
+    description:
+      "A Microsoft Access relational database connecting football teams, leagues, players, and match statistics. Our team used related tables, SQL queries, forms, and reports to organize and explore football data.",
+    tools: ["Microsoft Access", "SQL", "Relational database design", "Data analysis"],
+    confirmed:
+      "Our team developed Football Insights Database for ISE 305. The project brings football information into a structured relational database, allowing users to explore connections between teams, players, leagues, and matches.",
+    illustration: "database",
+    sections: [
+      {
+        heading: "Purpose",
+        text: "The database organizes football information across related entities so users can retrieve and compare data without searching through separate spreadsheets. We expanded its coverage to include additional teams and leagues.",
+      },
+      {
+        heading: "Database design",
+        text: "The project involved defining entities and attributes, selecting primary and foreign keys, and establishing relationships between tables. This structure connects related records and supports queries across multiple tables.",
+      },
+      {
+        heading: "Queries and analysis",
+        text: "SQL queries combine information from related tables, filter records, and summarize football statistics. Joins and aggregate functions help turn individual records into useful comparisons and results.",
+      },
+      {
+        heading: "Forms and reports",
+        text: "Microsoft Access forms provide an interface for working with database records, while reports present selected information in an organized format. Together, they make the database easier to use and its results easier to communicate.",
+      },
+      {
+        heading: "What I learned",
+        text: "Working on this team project strengthened my understanding of relational modeling, table relationships, SQL joins and aggregation, and the use of Access forms and reports. I can explain how these components work together to support data entry, retrieval, and analysis.",
+      },
+    ],
+    files: [
+      {
+        label: "Download database (Microsoft Access · ACCDB)",
+        path: "/projects/football-insights/football-insights.accdb",
+      },
+    ],
+  },
 ];
 
 export const skillGroups = [
