@@ -5,7 +5,7 @@ import { createPortal } from "react-dom";
 
 // "crosshair" = new cursor
 // "trail" = original circle and trailing dots
-const CURSOR_STYLE: string = "crosshair";
+const CURSOR_STYLE: string = "trail";
 // "trail" = original circle and trailing dots
 
 export function CursorTrail({
