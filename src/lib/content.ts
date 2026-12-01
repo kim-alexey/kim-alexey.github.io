@@ -188,6 +188,10 @@ export const projects: Project[] = [
     ],
     files: [
       {
+        label: "Project presentation (PDF)",
+        path: "/projects/football-insights/presentation.pdf",
+      },
+      {
         label: "Download database (Microsoft Access · ACCDB)",
         path: "/projects/football-insights/football-insights.accdb",
       },
